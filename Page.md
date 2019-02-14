@@ -3,7 +3,7 @@
 Page<T> contains an list of object that represents of the current page data. You wont be able to add or remove items form Page<T>, or Page<T>.
 You can easly create an new Page from an Ienumable, IQueryable or PagedList<T>.
 
-For information of creating an Page<T> form a PagedList<T>, [check here](PagedList.md)
+For information of creating an Page<T> form a PagedList<T>, [check here](PagedList)
 
 To create an Page form an array, use the folling code.
 This will create the first page of 2 items from an array of strings
