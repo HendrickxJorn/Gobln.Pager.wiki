@@ -1,5 +1,8 @@
 #Versions
 
+## 1.0.4
+- Remove Resources.resx
+
 ## 1.0.3
 - Remove unused code
 - PagedList.CurrentPageIndex can not be less then 1, if an value of less then 1 will be filled in this will be changed to 1. Or bigger then the total page count
