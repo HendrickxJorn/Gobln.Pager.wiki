@@ -1,5 +1,8 @@
 #Versions
 
+## 1.1.0
+- Add Core 3.0
+
 ## 1.0.4
 - Remove Resources.resx
 
