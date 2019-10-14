@@ -1,5 +1,8 @@
 #Versions
 
+## 1.1.1
+- ToPage() of Empty IEnumerable would give ‘Attempted to divide by zero’
+
 ## 1.1.0
 - Add Core 3.0
 
